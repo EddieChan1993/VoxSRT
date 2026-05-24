@@ -1,0 +1,39 @@
+# ── 模型文件（体积大，从 HuggingFace 单独下载）────────────────────────────
+server/models/
+*.safetensors
+*.pth
+*.gguf
+*.bin
+
+# ── Swift / Xcode ────────────────────────────────────────────────────────
+.build/
+*.o
+*.d
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+.swiftpm/
+VoxSRT.app/
+
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+*.log
+
+# ── macOS ────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# ── 运行时生成 ────────────────────────────────────────────────────────────
+/tmp/
+*.wav
